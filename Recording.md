@@ -19,6 +19,7 @@ This as well as saving data to json can be adjusted by enabling or disabling the
 # Recorder types
 
 There are different types of recorders.
+
 At the moment only one recorder node per scene should be used, otherwise it could lead to unexpected behaviour.
 
 ## Recorder (base)
