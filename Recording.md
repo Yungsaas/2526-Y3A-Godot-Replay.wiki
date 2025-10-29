@@ -25,6 +25,21 @@ https://github.com/user-attachments/assets/7a2678b0-11b4-468a-98e5-5ec9fe6337c7
 
 *video example of how to use this feature*
 
+## Adding nodes in gdscript code
+
+```gdscript
+recorder.add_node($"../ExampleNode")
+```
+
+This code will add the node ExampleNode to the recording.
+
+## Adding node groups in gdscript code
+
+```gdscript
+recorder.add_recording_group("ExampleGroup")
+```
+
+This code will add all nodes in the group ExampleGroup to the recording.
 --------------------------------------------------------------------
 
 # Recording data
