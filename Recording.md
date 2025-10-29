@@ -1,5 +1,7 @@
 # General Recording information
 
+The information below is relevant for all types of recorders listen on this wiki page.
+
 ## Adding nodes to the recording
 
 ## Recording data
