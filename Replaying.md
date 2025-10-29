@@ -6,7 +6,8 @@
 
 Under the replay_qol folder there will be a folder called "json", it will contain all of the recorded data.
 
-<img width="202" height="149" alt="Screenshot 2025-10-29 153034" src="https://github.com/user-attachments/assets/15bd6502-7d91-4456-ad90-215c25db65f0" />
+<img width="212" height="173" alt="Screenshot 2025-10-29 154304" src="https://github.com/user-attachments/assets/c5173822-e242-4551-b8d6-947b4b802af5" />
+
 
 The recorder node contains a slot for each type of json data.
 
