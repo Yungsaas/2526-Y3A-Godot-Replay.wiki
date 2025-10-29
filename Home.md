@@ -11,5 +11,5 @@ We wanted to create an easy to use plug in that extends Godot by adding new node
 - [Ghost players](https://github.com/Yungsaas/2526-Y3A-Godot-Replay/wiki/Ghost-players)
 
 As well as:
-- Being able to control replays by using a timeline slider
-- Saving replays as json files
+- [Being able to control replays by using a timeline slider](https://github.com/Yungsaas/2526-Y3A-Godot-Replay/wiki/Replaying#replay-controller)
+- [Saving replays as json files](https://github.com/Yungsaas/2526-Y3A-Godot-Replay/wiki/Replaying#replay-data-in-json)
