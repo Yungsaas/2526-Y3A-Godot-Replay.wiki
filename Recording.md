@@ -182,6 +182,20 @@ debug_print_positions()
 ## Instant replay recorder
 **Node type: Instant Replay Recorder**
 
+The instant replay recorder records the last set amount of frames upon pressing the replay hotkey.
+
+List of gdscript functions and their purpose:
+
+```gdscript
+#sets the maximum number of frames that can be recorded.
+set_max_recording_length(length_in_frames)
+```
+
+```gdscript
+#returns the current maximum number of frames allowed for recording.
+get_max_recording_length()
+```
+
 ## Clip recorder
 **Node type: Auto Clip Recorder**
 
