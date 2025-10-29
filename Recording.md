@@ -40,7 +40,7 @@ recorder.add_recording_group("ExampleGroup")
 ```
 
 This code will add all nodes in the group ExampleGroup to the recording.
---------------------------------------------------------------------
+
 
 # Recording data
 
