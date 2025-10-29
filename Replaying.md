@@ -1,6 +1,5 @@
-# Replay controller
-
-# Replay data in memory
+# Replay controller 
+**Only works with addon**
 
 A timeline sider in the in-game UI lets users move to any point in the recording.
 
@@ -12,6 +11,11 @@ https://github.com/user-attachments/assets/7fb681cc-5214-4bdd-9228-755ebf145245
 
 The game nodes can be resumed from any frame of the recording by clicking on the screen.
 
+# Replay data in memory
+
+The replay data in memory is saved in unordered multimaps, which map recorded data to each recorded frame.
+
+That data is not editable but can be overwritten by either making a new recording or loading a recording from json.
 
 # Replay data in json
 
