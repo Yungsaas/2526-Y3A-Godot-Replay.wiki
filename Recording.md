@@ -149,11 +149,11 @@ set_3d_json_path(json_3d_path)
 ```
 ```gdscript
 #sets the path to the json file that should be loaded (input)
-set_input_json_path(json_path)
+set_input_json_path(input_json_path)
 ```
 ```gdscript
 #sets the path to the json file that should be loaded (metadata)
-set_custom_json_path(json_path)
+set_custom_json_path(custom_json_path)
 ```
 ```gdscript
 #loads the recording from the set json file paths into memory for replaying
