@@ -70,6 +70,13 @@ Input actions with the following names will be ignored by the recording:
 
 ## Metadata recording
 
+To add metadata to the recording you have to define in gdscript code, which node and which metadata from that node you want to record.
+
+```gdscript
+recorder.add_custom_data($"../ExampleNode","ExampleMetadata")
+```
+This example code snippet will record the metadata "ExampleMetadata" from the node "ExampleNode".
+
 # Recorder types
 
 There are different types of recorders.
