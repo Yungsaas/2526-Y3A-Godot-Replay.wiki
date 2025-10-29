@@ -10,6 +10,8 @@ A UI button is used to Play/Stop the replay.
 
 https://github.com/user-attachments/assets/7fb681cc-5214-4bdd-9228-755ebf145245
 
+The game nodes can be resumed from any frame of the recording by clicking on the screen.
+
 
 # Replay data in json
 
