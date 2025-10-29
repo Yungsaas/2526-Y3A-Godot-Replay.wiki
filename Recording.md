@@ -188,18 +188,6 @@ The amount of recording frames can be modified in the instant replay recorder pr
 
 <img width="413" height="52" alt="image" src="https://github.com/user-attachments/assets/332cbcf8-8e31-44ff-bdcc-cf99ffc6fbbb" />
 
-List of gdscript functions and their purpose:
-
-```gdscript
-#sets the maximum number of frames that can be recorded.
-set_max_recording_length(length_in_frames)
-```
-
-```gdscript
-#returns the current maximum number of frames allowed for recording.
-get_max_recording_length()
-```
-
 ## Clip recorder
 **Node type: Auto Clip Recorder**
 
