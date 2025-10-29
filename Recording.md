@@ -1,8 +1,23 @@
 # General Recording information
 
-The information below is relevant for all types of recorders listen on this wiki page.
+The information below is relevant for all types of recorders listed on this wiki page.
 
 ## Adding nodes to the recording
+
+There four different ways to add nodes to the recorder.
+*Note that nodes that have not been added to a recorder will not get recorded!*
+
+### Adding nodes through the "recording" group
+
+If you are using the addon, a group called "recording" will be created automatically.
+
+In case that you are only using the extension without the addon, you will have to create a group called "recording" manually to use this method.
+
+
+To add nodes to the recorder, you need to add them to the recording group:
+
+<img width="820" height="317" alt="AddToGroup_final" src="https://github.com/user-attachments/assets/68dc9ea8-9e56-4b0e-822c-9ae397520b15" />
+
 
 ## Recording data
 
