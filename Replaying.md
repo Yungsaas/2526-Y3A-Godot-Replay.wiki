@@ -8,4 +8,4 @@
 
 When entering the replay menu, there will be an input container, showing a queue of the most recent inputs.
 
-*This works with the replay only if input recording was enabled before recording
+*This works with the replay only if input recording was enabled before recording*
