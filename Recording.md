@@ -189,5 +189,33 @@ The amount of recording frames can be modified in the instant replay recorder pr
 <img width="413" height="52" alt="image" src="https://github.com/user-attachments/assets/332cbcf8-8e31-44ff-bdcc-cf99ffc6fbbb" />
 
 ## Clip recorder
-**Node type: Auto Clip Recorder**
+**Node type: Auto Clipping Recorder**
 
+The clip recorder will save clips as json files.
+
+The clip size depends on the recording length + clip buffer size * 2(front buffer and end buffer).
+
+The clip buffer size defines the amount of frames that are saved before the clip recording started and after the clip has ended.
+
+The buffer size can be defined in the node properties of the clip recorder
+
+<img width="259" height="132" alt="image" src="https://github.com/user-attachments/assets/a1d2b8ea-97b1-42fd-8903-d8b57fc7dd61" />
+
+There are two functions that can be called to start and end the clip:
+```gdscript
+#starts recording the clip
+#example: call it when a player gets a kill to start the clip
+clip_begin()
+```
+```gdscript
+#ends the clip recording
+#example: call it when player got a second kill and x amount of time has passed to save a double kill clip
+clip_end()
+```
+
+There is also a plan to add a function to abort the clip (for example the timer for a double kill has run out, so the clip gets discarded)
+
+This function is still work in progress and is currently not callable
+```gdscript
+clip_abort()
+```
