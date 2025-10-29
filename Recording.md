@@ -4,6 +4,7 @@
 
 It is possible to record different types of data independently. 
 This can be adjusted by enabling or disabling them in the recorder node:
+
 <img width="256" height="579" alt="Recorder_Data_Types" src="https://github.com/user-attachments/assets/0bd1c591-2b16-45ce-b8f6-3dd78af32db7" />
 
 ### Position recording
