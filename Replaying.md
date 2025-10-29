@@ -2,9 +2,13 @@
 
 # Replay data in memory
 
+A timeline sider in the in-game UI lets users move to any point in the recording.
+
+By adjusting the slider the recorded nodes get set to their exact position and state in this frame.
+
+A UI button is used to Play/Stop the replay.
 
 https://github.com/user-attachments/assets/7fb681cc-5214-4bdd-9228-755ebf145245
-
 
 
 # Replay data in json
