@@ -11,4 +11,5 @@ We wanted to create an easy to use plug in that extends Godot by adding new node
 - Ghost players
 
 As well as:
+- Being able to control replays by using a timeline slider
 - Saving replays as json files
