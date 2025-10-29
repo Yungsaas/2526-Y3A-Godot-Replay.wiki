@@ -184,6 +184,10 @@ debug_print_positions()
 
 The instant replay recorder records the last set amount of frames upon pressing the replay hotkey.
 
+The amount of recording frames can be modified in the instant replay recorder properties
+
+<img width="413" height="52" alt="image" src="https://github.com/user-attachments/assets/332cbcf8-8e31-44ff-bdcc-cf99ffc6fbbb" />
+
 List of gdscript functions and their purpose:
 
 ```gdscript
