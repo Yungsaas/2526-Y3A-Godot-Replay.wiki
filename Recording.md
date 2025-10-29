@@ -86,6 +86,99 @@ At the moment only one recorder node per scene should be used, otherwise it coul
 ## Recorder (base)
 **Node type: Recorder**
 
+This is the base recorder, which the other recorder types are inheriting from.
+
+It is supposed to be used for all base recording purposes.
+
+List of gdscript functions and their purpose:
+
+```gdscript
+#call this when you want the recorder to record the data
+#we recommend to call it in "func _physics_process(_delta: float) -> void:" of the Recorder node
+update()
+```
+
+### Node related
+```gdscript
+#adds node to the recording
+add_node(node)
+```
+```gdscript
+#removes node from the recording (use before deleting nodes from the scene if they are being recorded)
+remove_node(node)
+```
+```gdscript
+#sets the tracked nodes to the passed node array
+set_tracked_nodes(new_tracked_nodes_array)
+```
+```gdscript
+#adds all nodes of a group to the recording
+add_recording_group(group_name)
+```
+```gdscript
+#adds metadata of a node to the recording, required when wanting to record metadata
+add_custom_data(node,metadata_name)
+```
+
+### Functionality
+```gdscript
+#starts the recording
+start_recording()
+```
+```gdscript
+#stops the recording
+stop_recording()
+```
+```gdscript
+#starts the replay
+start_replay()
+```
+```gdscript
+#stops the replay
+stop_replay()
+```
+
+### Data related
+```gdscript
+#sets the path to which the recording json for 2d position recordings should be saved
+set_json_path(json_path)
+```
+```gdscript
+#sets the path to which the recording json for 3d position recordings should be saved
+set_3d_json_path(json_path)
+```
+```gdscript
+#sets the path to which the recording json for input recordings should be saved
+set_input_json_path(json_path)
+```
+```gdscript
+#sets the path to which the recording json for metadata recordings should be saved
+set_custom_json_path(json_path)
+```
+```gdscript
+#loads the recording from the set json file paths into memory for replaying
+load_json_file()
+```
+
+### Misc and debugging
+```gdscript
+#returns a bool of whether the recording is currently being replayed or not
+get_replay_state()
+```
+```gdscript
+#prints all actions that are being pressed 
+check_input()
+```
+```gdscript
+#prints all tracked nodes
+debug_print_array()
+```
+```gdscript
+#prints all positions from all nodes that have ever been recorded, very heavy
+debug_print_positions()
+```
+
+
 ## Instant replay recorder
 **Node type: Instant Replay Recorder**
 
