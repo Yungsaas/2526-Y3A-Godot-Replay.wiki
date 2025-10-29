@@ -21,7 +21,7 @@ To add nodes to the recorder, you need to add them to the recording group:
 
 To add nodes this way you simply have to drag and drop them into the Nodes Array:
 
-https://github.com/user-attachments/assets/7a2678b0-11b4-468a-98e5-5ec9fe6337c7
+https://github.com/user-attachments/assets/3573bf0e-e254-43b4-97e9-ae92a9ba7fc1
 
 *video example of how to use this feature*
 
