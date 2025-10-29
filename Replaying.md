@@ -12,6 +12,7 @@ The recorder node contains a slot for each type of json data.
 
 <img width="407" height="121" alt="Screenshot 2025-10-29 153010" src="https://github.com/user-attachments/assets/0b2ef2d6-1872-4aac-86b0-6624132438df" />
 
+Simply drag and drop the json files into the corresponding slot and thedata will be loaded upon game launch
 
 # Input visualizer
 
