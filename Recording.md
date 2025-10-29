@@ -141,11 +141,11 @@ stop_replay()
 ### Data related
 ```gdscript
 #sets the path to the json file that should be loaded (2D positions)
-set_2d_json_path(json_path)
+set_2d_json_path(json_2d_path)
 ```
 ```gdscript
 #sets the path to the json file that should be loaded (3D positions)
-set_3d_json_path(json_path)
+set_3d_json_path(json_3d_path)
 ```
 ```gdscript
 #sets the path to the json file that should be loaded (input)
