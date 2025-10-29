@@ -141,7 +141,7 @@ stop_replay()
 ### Data related
 ```gdscript
 #sets the path to which the recording json for 2d position recordings should be saved
-set_json_path(json_path)
+set_2d_json_path(json_path)
 ```
 ```gdscript
 #sets the path to which the recording json for 3d position recordings should be saved
