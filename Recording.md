@@ -13,11 +13,19 @@ If you are using the addon, a group called "recording" will be created automatic
 
 In case that you are only using the extension without the addon, you will have to create a group called "recording" manually to use this method.
 
-
 To add nodes to the recorder, you need to add them to the recording group:
 
 <img width="820" height="317" alt="AddToGroup_final" src="https://github.com/user-attachments/assets/68dc9ea8-9e56-4b0e-822c-9ae397520b15" />
 
+### Adding nodes using the Nodes Array in the Recorder node properties
+
+To add nodes this way you simply have to drag and drop them into the Nodes Array:
+
+https://github.com/user-attachments/assets/7a2678b0-11b4-468a-98e5-5ec9fe6337c7
+
+*video example of how to use this feature*
+
+--------------------------------------------------------------------
 
 ## Recording data
 
