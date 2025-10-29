@@ -1,13 +1,13 @@
-# General Recording information
+**General Recording information**
 
-The information below is relevant for all types of recorders listed on this wiki page.
+*The information below is relevant for all types of recorders listed on this wiki page.*
 
-## Adding nodes to the recording
+# Adding nodes to the recording
 
 There four different ways to add nodes to the recorder.
 *Note that nodes that have not been added to a recorder will not get recorded!*
 
-### Adding nodes through the "recording" group
+## Adding nodes through the "recording" group
 
 If you are using the addon, a group called "recording" will be created automatically.
 
@@ -17,7 +17,7 @@ To add nodes to the recorder, you need to add them to the recording group:
 
 <img width="820" height="317" alt="AddToGroup_final" src="https://github.com/user-attachments/assets/68dc9ea8-9e56-4b0e-822c-9ae397520b15" />
 
-### Adding nodes using the Nodes Array in the Recorder node properties
+## Adding nodes using the Nodes Array in the Recorder node properties
 
 To add nodes this way you simply have to drag and drop them into the Nodes Array:
 
@@ -27,7 +27,7 @@ https://github.com/user-attachments/assets/7a2678b0-11b4-468a-98e5-5ec9fe6337c7
 
 --------------------------------------------------------------------
 
-## Recording data
+# Recording data
 
 It is possible to record different types of data independently. 
 
@@ -37,11 +37,11 @@ This as well as saving data to json can be adjusted by enabling or disabling the
 
 For more information on json saving, please visit [Replay data in json](https://github.com/Yungsaas/2526-Y3A-Godot-Replay/wiki/Replaying#replay-data-in-json)
 
-### Position recording
+## Position recording
 
 The recorder will record relevant 3D or 2D position data, depending on the node type that the recorded node has.
 
-### Input recording
+## Input recording
 
 The recorder will record all input events. 
 
@@ -53,7 +53,7 @@ Input actions with the following names will be ignored by the recording:
 - "start_replay"
 - "stop_replay"
 
-### Metadata recording
+## Metadata recording
 
 # Recorder types
 
